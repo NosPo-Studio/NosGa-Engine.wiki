@@ -1,6 +1,3 @@
-The engine have some general functions storen in `global`.
-
-# Console outputs
 All these output methods are outputing into the console as well as into the logfile `"./logs/nosGa.log"`.
 ### global.log(...)
 Is printing the arguments into the console with `[INFO] ` in front of it.
