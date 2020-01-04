@@ -3,6 +3,8 @@
 
 
 # Overview
+[Print functions](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Print-functions)
+
 [Engine functions](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Engine-functions)
 
 [Engine variables](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Engine-variables)
