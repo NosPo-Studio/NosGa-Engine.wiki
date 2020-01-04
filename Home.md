@@ -1,1 +1,1 @@
-This wiki is under construction right now.
+# This wiki is under construction right now.
