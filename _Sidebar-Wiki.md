@@ -11,6 +11,8 @@
 
 [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea)
 
+[EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler)
+
 [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure)
 
 # Templates
