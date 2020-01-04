@@ -7,6 +7,10 @@
 
 [Engine variables](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Engine-variables)
 
+[GameObject](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject)
+
+[RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea)
+
 [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure)
 
 # Templates
