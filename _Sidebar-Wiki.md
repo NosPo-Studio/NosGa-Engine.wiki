@@ -11,3 +11,5 @@
 
 # Templates
 [State template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/State-template)
+
+[GameObject template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-template)
