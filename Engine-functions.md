@@ -21,6 +21,10 @@ Is printig `t` serialized into the console.
 ### global.fatal(...)
 Is closing the engine after printing the arguments into the console with `[FATAL] ` in front of it.
 
+### global.debug(...)
+Is only printing the outputs if `global.isDev == true`.
+It sets `[DEBUG] ` in front of the message.
+
 ### cprint(...)
 Is a global function to print into the console.
 Can be usefull to debug independent libraries
