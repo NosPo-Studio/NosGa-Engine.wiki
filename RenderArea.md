@@ -1,4 +1,4 @@
-RenderAreas are the windows in the engine.
+RenderAreas are the windows in NosGa.
 Multiple RenderAreas can display the same sceene as well as seperate sceenes independently from each other.
 Anything you wanna display in the engine is going over the RenderAreas.  
 
