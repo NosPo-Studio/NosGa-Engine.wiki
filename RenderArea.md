@@ -43,6 +43,6 @@ args = {
 }
 ```
 
-
+### RenderArea:addGO(GameObject: table, args: table)
 
 
