@@ -34,8 +34,9 @@ Is acting like `global.log()` but sets nothing in front of it.
 This function should only be use for "low level" console outputs like the LUA console.
 
 # General functions
-### global.addRA(args)
+### global.addRA(args: table)
 Creates a new [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).
+More informations you can get [here](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).
 
 ### global.changeState(state: string)
 Chages the current calculated state.
