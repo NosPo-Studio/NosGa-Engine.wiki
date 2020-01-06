@@ -4,7 +4,7 @@ Anything you wanna display in the engine is going over the RenderAreas.
 
 A render area is calling the `GameObject:update()`function for any visible GameObject per default.  
 To update GameObjects outside of the visible area you can use the `narrowUpdateExpansion` setting to set a global value or giving it as argument to a specific RenderArea on creaton.   
-For mor infos see [NosGa config](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config).
+For more infos see [NosGa config](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config).
 
 ### global.addRA(args: table): table
 This is the function you should use to create a new RenderArea.  
