@@ -35,8 +35,8 @@ This function should only be use for "low level" console outputs like the LUA co
 
 # General functions
 ### global.addRA(args: table): table
-Creates a new [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).  
-For more infos see [here](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).  
+Creates a new RenderArea.  
+For more infos see [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).  
 
 ### global.changeState(state: string)
 Chages the current calculated state.
