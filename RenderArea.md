@@ -45,4 +45,7 @@ args = {
 
 ### RenderArea:addGO(GameObject: table, args: table)
 
-
+| Type | Parameter | Description |
+| - | - | - |
+| *int* | width rrrrrrrrrrrrr| Screen buffer width |
+| *int* | height | Screen buffer height |
