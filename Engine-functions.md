@@ -41,5 +41,9 @@ For more infos see [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wik
 ### global.changeState(state: string)
 Chages the current calculated state.
 
+| Parameter  | Type | Description |
+| - | - | - |
+| state | string | The name of the state.|
+
 ### global.getState(): table
 Return the current calculated state.

@@ -7,9 +7,14 @@ To update GameObjects outside of the visible area you can use the `narrowUpdateE
 For more infos see [NosGa config](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config).
 
 ### global.addRA(args: table): table
-This is the function you should use to create a new RenderArea.  
+This is the function you should use to create a new RenderArea.
 It return the crated RenderArea.
 
+| Parameter | Type | Description |
+| - | - | - |
+| args | table | In this table you refer the attributes for the RenderArea |
+
+The following args are accepted.
 Multiple accepted arg names are seperated by `/`.  
 *Optional arg.
 
@@ -29,7 +34,66 @@ Multiple accepted arg names are seperated by `/`.
 | * lbl / layerBlacklist | table | In this table you can define layers the RenderArea should not render. So if you dont wanna the layers 1 and 3 to be rendered you need to set a table like this: <br> { <br> &nbsp; [1] = true, <br> &nbsp; [3] = true, <br>} |
 | * drawBorders | bool | If true the RenderArea is drawing a simple border around it self. |
 | * borderColor | hex |  Defined the color of the debugging border. |
-| * nue / narrowUpdateExpansion | table / bool | For more infos see <https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config> |
+| * nue / narrowUpdateExpansion | table / bool | For more infos see: <https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config> |
 
+### RenderArea:addGO(GameObject: string, args: table)
+Creates an object from the GameObject and assign it to the RenderAreas scene.
 
-### RenderArea:addGO(GameObject: table, args: table)
+| Parameter | Type | Description |
+| - | - | - |
+| GameObject | string | The name of the GameObject you wanna add. |
+| args | table | The arguments for the GameObject you wanna add. <br> For more infos see: <https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject> |
+
+### RenderArea:remGO(GameObject: table)
+Removes the GameObject from the scene.
+
+| Parameter | Type | Description |
+| - | - | - |
+| GameObject | table | The object of the GameObject you wanna remove. |
+
+### RenderArea:moveCamera(x: int, y: int)
+Moves the camera.
+
+| Parameter | Type | Description |
+| - | - | - |
+| x | int | The amout of pixels the camera moves on the x axis. |
+| y | int | The amout of pixels the camera moves on the y axis. |
+
+### RenderArea:moveCameraTo(x: int, y: int)
+Moves the camera to a strict position.
+
+| Parameter | Type | Description |
+| - | - | - |
+| x | int | The pixel the camera moves to on the x axis. |
+| y | int | The pixel the camera moves to on the y axis. |
+
+### RenderArea:getPOV(): fromX: int, toX: int, fromY: int, toX: int
+Returns the current visible relative field of view dependent from the camera position.
+
+### RenderArea:getLastPOV(): fromX: int, toX: int, fromY: int, toX: int
+Returns the visible relative field of view of the last frame dependent from the camera position.
+
+### RenderArea:getRealPOV(): fromX: int, toX: int, fromY: int, toX: int
+Returns the area on the screen the RenderArea is using in pixels.
+
+### RenderArea:getPixelPos(x: int, y: int): relativePosX: int, relativePosY: int
+Returns the relative position of the pixel in the scene dependent from the camera position.
+
+| Parameter | Type | Description |
+| - | - | - |
+| x | int | The x pixel on the screen. |
+| y | int | The y pixel on the screen. |
+
+### RenderArea:getGOPos(GameObject: table): relativePosX: int, relativePosY: int
+Returns the position of the GameObject in the screen independent from the camera position.
+
+| Parameter | Type | Description |
+| - | - | - |
+| GameObject | table | The object of a GameObject. |
+
+### RenderArea:resetCMI()
+Resets the camera move instructions.
+So if you call the resetCMI function, all moveCamera/moveCameraTo calls of the same frame will not be executed.
+
+### RenderArea:rerenderAll()
+Completly rerender all visible GameObjects (For debugging purpose).
