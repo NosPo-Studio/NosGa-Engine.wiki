@@ -9,6 +9,8 @@
 
 [GameObject](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject)
 
+[GameObject components](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-components)
+
 [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea)
 
 [EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler)

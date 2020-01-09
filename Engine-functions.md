@@ -1,5 +1,5 @@
 The engine have some general functions stored in `global`.  
-For more informations about adding new functions/variables see [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
+For more informations about adding new functions/variables see: [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
 
 # Console output
 All these output methods are outputing into the console as well as into the logfile `"./logs/nosGa.log"`.

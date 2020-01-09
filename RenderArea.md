@@ -8,7 +8,7 @@ For more infos see [NosGa config](https://github.com/NosPo-Studio/NosGa-Engine/w
 
 ### global.addRA(args: table): table
 This is the function you should use to create a new RenderArea.
-It return the crated RenderArea.
+It return the created RenderArea.
 
 | Parameter | Type | Description |
 | - | - | - |
@@ -27,7 +27,7 @@ Multiple accepted arg names are seperated by `/`.
 | * parent | table | With this args you can give the RenderArea a other RenderArea as parent.  If you do this both RenderAreas will display the same sceen/GameObjects. So you can see the same scene from different camera positions or/and with diferent blacklisted layers. Usefull for debugging purpose or to make a mirror e.g.. |
 | * layer | int | Amout of layers the render area can display. If nil it takes `global.conf.renderLayerAmount` as value. |
 | * silend | bool | If true the render area does not affect the sceen beside of calling the `GameObject:draw()` function. |
-| * name | string | Sets the name of the RenderArea. Used in some default debugging messages. |
+| * name | string | The name of the RenderArea. Used in some engine debugging messages. |
 | * id | int | Same as name but with a int. |
 | * cx / cameraPosX | int | Sets the x camera pos. Default value is 0. |
 | * cy / cameraPosY | int | Sets the y camera pos. Default value is 0. |
@@ -36,8 +36,11 @@ Multiple accepted arg names are seperated by `/`.
 | * borderColor | hex |  Defined the color of the debugging border. |
 | * nue / narrowUpdateExpansion | table / bool | For more infos see: <https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config> |
 
-### RenderArea:addGO(GameObject: string, args: table)
-Creates an object from the GameObject and assign it to the RenderAreas scene.
+### RenderArea:addGO(GameObject: string, args: table): GameObject: table
+Creates an object from the GameObject class and assign it to the RenderAreas scene.
+It returns the created GameObject.
+
+For more informations see: [GameObject](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject).
 
 | Parameter | Type | Description |
 | - | - | - |
@@ -85,7 +88,7 @@ Returns the relative position of the pixel in the scene dependent from the camer
 | y | int | The y pixel on the screen. |
 
 ### RenderArea:getGOPos(GameObject: table): relativePosX: int, relativePosY: int
-Returns the position of the GameObject in the screen independent from the camera position.
+Returns the position of the GameObject on the screen independent from the camera position.
 
 | Parameter | Type | Description |
 | - | - | - |
@@ -93,7 +96,7 @@ Returns the position of the GameObject in the screen independent from the camera
 
 ### RenderArea:resetCMI()
 Resets the camera move instructions.
-So if you call the resetCMI function, all moveCamera/moveCameraTo calls of the same frame will not be executed.
+So if you call the resetCMI function, all moveCamera/moveCameraTo calls from the same frame will not be executed.
 
 ### RenderArea:rerenderAll()
 Completly rerender all visible GameObjects (For debugging purpose).

@@ -1,5 +1,5 @@
 The engine have some general variables stored in `global`.  
-For more informations about adding new variables/functions see [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
+For more informations about adding new variables/functions see: [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
 
 ***Should NOT changed by the user to prevent engine issures!**
 

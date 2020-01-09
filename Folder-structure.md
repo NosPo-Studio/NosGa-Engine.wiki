@@ -1,5 +1,5 @@
 All files in the following folders will be automaticly loaded by NosGa and stored in global with his name as index.
-It will load sub folders too but storing the content of it independelty from the sub dir in the most cases.
+It will load sub folders too but storing the content of it independelty from the sub dir path in the most cases.
 ### ./data/states/
 Stored in: `global.state[...]`
 
