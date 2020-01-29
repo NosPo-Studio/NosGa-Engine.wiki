@@ -3,8 +3,12 @@ Multiple RenderAreas can display the same sceene as well as seperate sceenes ind
 Anything you wanna display in the engine is going over the RenderAreas.  
 
 A render area is calling the `GameObject:update()`function for any visible GameObject per default.  
-To update GameObjects outside of the visible area you can use the `narrowUpdateExpansion` setting to set a global value or giving it as argument to a specific RenderArea on creaton.   
-For more infos see [NosGa config](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config).
+To update GameObjects outside of the visible area you can use the `narrowUpdateExpansion` setting to set a global value (see [NosGa config](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config)) or give it as argument to a specific RenderArea on creaton.   
+
+### narrowUpdateExpansion:table/bool
+If the `narrowUpdateExpansion == false` the RenderArea is updating all containing GameObject independently from its position.  
+Otherwise the narrowUpdateExpansion should be numeretic table containing the amout of pixels a GameObject can be away from the RenderArea but still will be updated.  
+`narrowUpdateExpansion = {left, right, top, bottom}`.
 
 ### global.addRA(args: table): table
 This is the function you should use to create a new RenderArea.
@@ -34,7 +38,7 @@ Multiple accepted arg names are seperated by `/`.
 | * lbl / layerBlacklist | table | In this table you can define layers the RenderArea should not render. So if you dont wanna the layers 1 and 3 to be rendered you need to set a table like this: <br> { <br> &nbsp; [1] = true, <br> &nbsp; [3] = true, <br>} |
 | * drawBorders | bool | If true the RenderArea is drawing a simple border around it self. |
 | * borderColor | hex |  Defined the color of the debugging border. |
-| * nue / narrowUpdateExpansion | table / bool | For more infos see: <https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-config> |
+| * nue / narrowUpdateExpansion | table / bool | For more informations see above. |
 
 ### RenderArea:addGO(GameObject: string, args: table): GameObject: table
 Creates an object from the GameObject class and assign it to the RenderAreas scene.

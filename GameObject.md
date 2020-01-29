@@ -14,10 +14,10 @@ For more informations about automatic called functions see: [EventHandler](https
 
 # Components
 A GameObject can contain various components like sprites or trigger.
-The components a GameObject have are defined by the creation of it.
+The components a GameObject have are defined at the creation of it.
 That can happen directly in the class or via argument on creation.
 
-*** Function only usefull with specific component attached to the GameObject.** 
+**\* Function only usefull with specific component attached to the GameObject.** 
 
 For more informations see: [GameObject components](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-components).
 
@@ -41,8 +41,9 @@ Multiple accepted arg names are seperated by `/`.
 | - | - | - |
 | x / posX | int | The x position in the scene. |
 | y / posY | int | The y position in the scene. |
-| * sx / sizeX | int | The x size of the GameObject in pixels. Used to automaticly create clearAreas. |
-| * sy / sizeY | int | The y size of the GameObject in pixels. Used to automaticly create clearAreas. |
+| sx / sizeX | int | The x size of the GameObject in pixels. This is necessary for the engine to know if the GameObject needs to be rendered. It also creates a ClearArea based on the size. |
+| sy / sizeY | int | The y size of the GameObject in pixels. This is necessary for the engine to know if the GameObject needs to be rendered. It also creates a ClearArea based on the size. |
+| * noSizeArea | bool | Prevents the GameObject from creating a ClearArea based on the size. |
 | * layer | int | The layer of the GameObject in the scene. Higher layer will rendered infront of lower layers. If nil it will set the highest possible layer. |
 | * name | string| The name of the GameObject. Used in some engine debugging messages. |
 | * components | table | In this table you define the components of the GameObject. |
@@ -62,6 +63,9 @@ Moves the GameObject to the position.
 | - | - | - |
 | x | int | The position in pixels to move to on the x axis. |
 | y | int | The position in pixels to move to on the y axis. |
+
+### GameObject:getName(): name: string
+Returns the name given as argument on creation.
 
 ### GameObject:getPos(): posX: int, posY: int
 Returns the current position in the scene.
@@ -127,13 +131,3 @@ Sets the current speed of the GameObject.
 | - | - | - |
 | x | float | The speed on the x axis. |
 | y | float | The speed on the y axis. |
-
-
-
-
-
-
-
-
-
-END
