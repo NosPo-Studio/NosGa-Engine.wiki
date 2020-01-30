@@ -34,6 +34,26 @@ Is acting like `global.log()` but sets nothing in front of it.
 This function should only be use for "low level" console outputs like the LUA console.
 
 # General functions
+### global.load(dataGroups: table)
+Loads all given data groups.
+DataGroups are given by useing a table like:
+
+```lua
+dataGroups = {
+	states = true,
+	reload = true,
+}
+```
+
+The groups `reload` is used to reload groups.
+If the group `reload` false/nil all already loaded dataGroups will be ignored.
+
+For more informations see: [Folder-structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure).
+
+| Parameter  | Type | Description |
+| - | - | - |
+| dataGroups | table | A table containing the dataGroups to load. |
+
 ### global.addRA(args: table): table
 Creates a new RenderArea.  
 For more infos see [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).  
