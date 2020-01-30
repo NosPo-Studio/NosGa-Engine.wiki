@@ -34,6 +34,9 @@ Is acting like `global.log()` but sets nothing in front of it.
 This function should only be use for "low level" console outputs like the LUA console.
 
 # General functions
+### nge_getGlobal()
+Is a global function returning global.
+
 ### global.load(dataGroups: table)
 Loads all given data groups.
 DataGroups are given by useing a table like:
