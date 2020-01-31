@@ -8,7 +8,9 @@ All following descripted functions can be stored in the States as well as in Gam
 The State functions will only be called if the State is currently calculated.
 The GameObjec functions will be called under the same conditions as the update function.
 
-For more informations see: [GameObject](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject) and [Getting started](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Getting-started).
+For more informations see:  
+[GameObject](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject)  
+[Getting started](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Getting-started)  
 
 # Signal functions
 To have a function called on a incoming signal you just need to have a function named like the signal in your code.
@@ -31,7 +33,9 @@ One time for the `key_down` signal and one time for the `key_pressed` signal.
 To prevent such a behaviour you can use more specific functions like `ctrl_jump_key_down()`.
 This function will only called on a `key_down` event matching the entry.
 
-For more informations see: [Controls](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Controls)
+For more informations see:  
+[Controls](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Controls)  
+[NosGa signals](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-signals)  
 
 ### ctrl_...(signal: table, signalName: string)
 

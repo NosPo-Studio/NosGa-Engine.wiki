@@ -17,19 +17,19 @@ dataGroup: states
 ### ./data/parents/
 Here are stored the parent classes your gameObjects can inheritance from.
 
-Stored in: `global.parent[...]`
+Stored in: `global.parent[...]`  
 dataGroup: parents
 
 ### ./data/gameObjects/
 Here you should store the gameObject classes used for nearly anything in NosGa.
 
-Stored in: `global.gameObject[...]`
+Stored in: `global.gameObject[...]`  
 dataGroup: gameObjects
 
 ### ./data/global/
 Here you should store global functions/tables/variables loaded direcly into the global table.
 
-Stored in: `global[...]`
+Stored in: `global[...]`  
 dataGroup: global
 
 ### ./data/structuredGlobal/
@@ -37,13 +37,13 @@ Structured global is acting a little different to the other folders cause here t
 
 e.g.: `./data/structuredGlobal/example/example.lua` will be stored in `global.example.example`.
 
-Stored in: `global[...]`
+Stored in: `global[...]`  
 dataGroup: structuredGlobal
 
 ### ./texturePacks/[`global.conf.texturePack`]/
 Here you should store the textures use i your program.
 
-Stored in: `global.texture[...]`
+Stored in: `global.texture[...]`  
 dataGroup: textures
 
 ### ./mods/

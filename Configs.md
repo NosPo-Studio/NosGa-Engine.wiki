@@ -32,7 +32,7 @@ Defines the size of the console on the y axix.
 If true the console is drawed on any change instead of once a frame.
 This can negativly affect the performance of course.
 
-It has only an affect if the engine is inDev mode and doubleBuffering is used.
+It has only an affect if the engine is `inDev` mode and `doubleBuffering` is used.
 
 ### preferModTextures: bool
 If true mod textures overwrites default textures.
@@ -59,7 +59,8 @@ It is only reconnement to deactivate this for engine debugging purpose.
 If true NosGa is using OCs gpu.copy/paste function to move Sprites.
 This take out the need of rerender the whole Sprite in some cases and can cause in big performance improvements on Sprite movement.
 
-Only available with DoubleBuffering enabled.
+Only available with DoubleBuffering enabled.  
+It is only reconnement to deactivate this for engine debugging purpose.
 
 ### forceSmartMove: bool
 Forces SmartMove even with DoubleBuffering disabled.
@@ -86,7 +87,6 @@ Defines if data loading debugging messanges are printed to the console.
 If true it is printing the variable name/error msg of any dynamicly loaded file onto the console.
 
 It is reconnement to let this always true.  
-Only if isDev is active.
 
 ### *reDebug: bool
 Defines if render engine debugging messanges are printed to the console.  

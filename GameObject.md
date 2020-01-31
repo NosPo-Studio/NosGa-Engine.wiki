@@ -1,4 +1,4 @@
-Anything happening in NosGa is stored in GameObjects (beside of the current calculated state).
+Anything happening in NosGa is stored in GameObjects (beside of the current calculated state and parents).
 If a GameObject is created, the engine is managing it by it self.
 This means you do not care about the rendering, updating or physically calulations of it.  
 A GameObject can contain various functions automaticly called by the engine (see: [GameObject template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-template) and [EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler)).  
@@ -8,22 +8,21 @@ The GameObject main class contains some variables flagged with "nge" that are im
 Overwriting them will probably cause is fatal errors.
 So you only should overwrite/use them if you exactly know what there are doing.
 
-For more informations about adding new GameObject classes see: [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataGameObjects).  
-For more informations about the GameObject structure see: [GameObject class template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-template).  
-For more informations about automatic called functions see: [EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler).
+For more informations see:   
+[Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataGameObjects).  
+[GameObject class template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-template).  
+[EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler).  
 
 # Components
 A GameObject can contain various components like sprites or trigger.
 The components a GameObject have are defined at the creation of it.
 That can happen directly in the class or via argument on creation.
 
-**\* Function only usefull with specific component attached to the GameObject.** 
-
 For more informations see: [GameObject components](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-components).
 
 # Functions
 
-### RenderArea:addGO(GameObject: string, args: table)GameObject: table
+### RenderArea:addGO(GameObject: string, args: table) GameObject: table
 This is the function you should use to create a new GameObject.
 It return the created GameObject.
 
@@ -87,18 +86,6 @@ Removes the GameObject.
 
 ### *GameObject:addForce(x: float, y: float, maxSpeed: float)
 Add force to the GameObject.
-This affecs the current speed of the GameObject.
-
-*Only usefull if a RigidBody is attached to the GameObject.
-
-| Parameter | Type | Description |
-| - | - | - |
-| x | float | The force added to the GameObject on the x axis. |
-| y | float | The force added to the GameObject on the y axis. |
-| maxSpeed | float | If the speed of the GameObject on a axis would be >= maxSpeed after adding the force the speed on that axis will be set to maxSpeed. |
-
-### *GameObject:addForce(x: float, y: float, maxSpeed: float)
-Adds force to the GameObject.
 This affecs the current speed of the GameObject.
 
 *Only usefull if a RigidBody is attached to the GameObject.

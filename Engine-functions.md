@@ -37,29 +37,29 @@ This function should only be use for "low level" console outputs like the LUA co
 ### nge_getGlobal()
 Is a global function returning global.
 
-### global.load(dataGroups: table)
+### global.load(assetGroups: table)
 Loads all given data groups.
-DataGroups are given by useing a table like:
+`assetGroups` are given by useing a table like:
 
 ```lua
-dataGroups = {
+assetGroups = {
 	states = true,
 	reload = true,
 }
 ```
 
-The groups `reload` is used to reload groups.
-If the group `reload` false/nil all already loaded dataGroups will be ignored.
+The group `reload` is used to reload groups.
+If the group `reload` false/nil all already loaded `assetGroups` will be ignored.
 
 For more informations see: [Folder-structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure).
 
 | Parameter  | Type | Description |
 | - | - | - |
-| dataGroups | table | A table containing the dataGroups to load. |
+| assetGroups | table | A table containing the assetGroups to load. |
 
 ### global.addRA(args: table): table
 Creates a new RenderArea.  
-For more infos see [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).  
+For more infos see: [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea).  
 
 ### global.changeState(state: string)
 Chages the current calculated state.

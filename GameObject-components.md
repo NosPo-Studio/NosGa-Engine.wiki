@@ -41,7 +41,7 @@ Multiple accepted arg names are seperated by `/`.
 ### Sprite
 A Sprite is rendering the given texture.  
 Currently it can only use the "OCGLT" (v0.1-v0.2) format.  
-The animation format "OCGLA" as well as the image format from IgorTimofeev will come in future updated.
+The animation format "OCGLA" as well as the image format by IgorTimofeev will come in future updates.
 
 The following args are accepted.
 Multiple accepted arg names are seperated by `/`.  
@@ -66,7 +66,7 @@ Multiple accepted arg names are seperated by `/`.
 | Argument | Type | Description |
 | - | - | - |
 | * hp / halfPixel / calculateHalfPixel | bool | If true the y axis will calculated at half speed. So if the speedY == 1 if will move just a half pixel instead of a full one. |
-| * g ( gravitation / gravitationFactor | float | The gravitation acting on the RigidBody. |
+| * g / gravitation / gravitationFactor | float | The gravitation acting on the RigidBody. |
 | * stiffness | float | The amout of speed/force the RigidBody is loosing over time. |
 | \* \*\* mass | float | The mass of the RigidBody. |
 | \* \*\* hardness | float | The amout of energy keeped on a collision. If set to 1 the kinetic energy will transfered 1:1. If set to 2 the kinetic energy will doubled on collision. |
@@ -89,7 +89,7 @@ Multiple accepted arg names are seperated by `/`.
 | * callFunction / callOwnFunction | bool | If true the collider is calling its own listedFucntion on collision. Default value is: true. |
 
 ### BoxTrigger
-The is calling its listedFucntion if it overlaps with an other trigger or an Collider.
+A BoxTrigger is calling its listedFucntion if it overlaps with an other trigger or an Collider.
 
 The following args are accepted.
 Multiple accepted arg names are seperated by `/`.  

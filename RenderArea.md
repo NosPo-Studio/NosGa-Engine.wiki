@@ -49,7 +49,7 @@ For more informations see: [GameObject](https://github.com/NosPo-Studio/NosGa-En
 | Parameter | Type | Description |
 | - | - | - |
 | GameObject | string | The name of the GameObject you wanna add. |
-| args | table | The arguments for the GameObject you wanna add. <br> For more infos see: <https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject> |
+| args | table | The arguments for the GameObject you wanna add. |
 
 ### RenderArea:remGO(GameObject: table)
 Removes the GameObject from the scene.
