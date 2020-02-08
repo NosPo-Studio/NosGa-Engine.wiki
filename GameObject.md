@@ -1,12 +1,12 @@
 Anything happening in NosGa is stored in GameObjects (beside of the current calculated state and parents).
-If a GameObject is created, the engine is managing it by it self.
+If a GameObject is created, the engine is managing it by itself.
 This means you do not care about the rendering, updating or physically calulations of it.  
 A GameObject can contain various functions automaticly called by the engine (see: [GameObject template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-template) and [EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler)).  
 
 **IMPORTANT:** You should not define variables having "nge" at the beginning of its name.
 The GameObject main class contains some variables flagged with "nge" that are important for the engine.
-Overwriting them will probably cause is fatal errors.
-So you only should overwrite/use them if you exactly know what there are doing.
+Overwriting them will probably cause in fatal errors.
+So you only should overwrite/use them if you exactly know what you are doing.
 
 For more informations see:   
 [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataGameObjects).  

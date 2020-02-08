@@ -6,9 +6,9 @@ For more informations see:
 &#8195; [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
 
 # States
-The main code of your program are stored as state in `"./data/states/"` and is available in `global.state[...]`.
+The main code of your program is stored as state in `"./data/states/"` and is available in `global.state[...]`.
 
-It is reconnement to store the most of your variables in the state table to have them avaiable in `global.state[STATE]`.
+It is recommended to store the most of your variables in the state table to have them avaiable in `global.state[STATE]`.
 
 The state calculated per default can be defined in the `nosGaConf.lua` file.
 To change the current calculated state use `global.changeState(state: string)`.
@@ -21,14 +21,14 @@ For more informations see:
 
 # Asset loading 
 At first after setting up the state you have to load all asset groups needed for the project.
-These should happen with `global.load(assetGroups: table)`.
+This should happen with `global.load(assetGroups: table)`.
 
 For more informations see:  
 &#8195; [Engine functions](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Engine-functions)  
 &#8195; [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure)  
 
 # Windows
-All graphics is NosGa are rendered to RenderAreas (windows), these are also managinging the GameObjects so to write a program we need to create one or multiple RenderAreas first using `global.addRA(args: table)`.
+All graphics in NosGa are rendered to RenderAreas (windows), these are also managing the GameObjects so to write a program we need to create one or multiple RenderAreas first using `global.addRA(args: table)`.
 
 For more informations see:  
 &#8195; [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea)  
@@ -50,9 +50,9 @@ Of course the NosGa engine provides various debugging features.
 
 ### Console
 The console is showing various engine debugging informations as well as your prints.
-Wich engine debugging outputs are printet can be defined in the `nosGaConf.lua` file.
+Which engine debugging outputs are printet can be defined in the `nosGaConf.lua` file.
 
-The console also gives the possibility to direckly run LUA code at runtime.
+The console also gives the possibility to directly run LUA code at runtime.
 The text input can be activated by clicking on it or by pressing f2 (per default).
 Auto completion in possible by pressing the "tab" key.
 The console visibility can be toggled by pressing `f1` (per default).
@@ -72,10 +72,10 @@ For more informations see:
 By pressing the key `f6` (per default) you can clear and totally rerender the screen.
 
 ### Runtime infos
-By pressing the key `f3` (per default) you can toggle the runtime info display showing some generel debugging informations like:  
+By pressing the key `f3` (per default) you can toggle the runtime info display showing some general debugging informations like:  
 &#8195; the current framerate,  
 &#8195; the current frame,  
-&#8195; the enginen version etc.  
+&#8195; the engine version etc.  
 
 # Known problems
 ### Memory leak

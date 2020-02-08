@@ -2,7 +2,7 @@ The engine have some general functions stored in `global`.
 For more informations about adding new functions/variables see: [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
 
 # Console output
-All these output methods are outputing into the console as well as into the logfile `"./logs/nosGa.log"`.
+All these output methods are printing into the console as well as into the logfile `"./logs/nosGa.log"`.
 ### global.log(...)
 Is printing the arguments into the console with `[INFO] ` in front of it.
 It should be used to output basic infos.

@@ -1,7 +1,7 @@
 The engine have some general variables stored in `global`.  
 For more informations about adding new variables/functions see: [Folder structure](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Folder-structure#dataglobal).
 
-***Should NOT changed by the user to prevent engine issures!**
+***Should NOT changed by the user to prevent engine issues!**
 
 ### global.isRunning: bool
 Defines if the engine is running.
@@ -11,20 +11,20 @@ Defines if the engine is running in development mode.
 This option activates some debugging features/outputs.
 
 ### global.conf: table
-Here are stored all settings made in nosGaConf/conf.lua.
+All settings made in nosGaConf/conf.lua are stored here.
 
 ### global.controls: table
-Here are stored all settings made in controls.ini.
+All settings made in controls.ini are stored here.
 See more informations in [EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler)
 
 ### global.state: table
-Here are stored all loaded states.
+All loaded states are stored here.
 You can access them by using `global.state.STATE` or `global.state[STATE]` to get access to your state variables from any point of the code.
 
 ### global.parent: table
-Here are stored all loaded parent classes.
+All loaded parent classes are stored here.
 You can access them by using `global.parent.PARENT` or `global.parent[PARENT]` to get access the loaded parents.
-It is not reconnement to change variables here.
+It is not recommended to change variables here.
 
 ### global.texture: table
 Same as `global.parent` but for textures tables.

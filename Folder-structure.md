@@ -1,6 +1,6 @@
-All files in the following folders will be automaticly loaded by NosGa and stored in global with his name as index.
-It will load sub folders too but storing the content of it independelty from the sub dir path in the most cases.
-Any here listed folder is associated to a dataGroups. 
+All files in the following folders will be automatically loaded by NosGa and stored in global with its name as index.
+It will load sub folders too but storing the content of it independently from the sub dir path in the most cases.
+Any folder listed here is associated to a dataGroups. 
 These dataGroups used to define the folders/assets to load on reload key press (defined in `nosGaConf.lua`) or by calling `global.load(dataGroups: table)`.
 
 For more informations see:  
@@ -15,7 +15,7 @@ dataGroup: states
 
 
 ### ./data/parents/
-Here are stored the parent classes your gameObjects can inheritance from.
+Here the parent classes are stored your gameObjects can inherit from.
 
 Stored in: `global.parent[...]`  
 dataGroup: parents
@@ -41,7 +41,7 @@ Stored in: `global[...]`
 dataGroup: structuredGlobal
 
 ### ./texturePacks/[`global.conf.texturePack`]/
-Here you should store the textures use i your program.
+Here you should store the textures used in your program.
 
 Stored in: `global.texture[...]`  
 dataGroup: textures
