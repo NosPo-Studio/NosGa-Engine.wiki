@@ -41,9 +41,11 @@ Multiple accepted arg names are seperated by `/`.
 ### Sprite
 A Sprite is rendering the given texture.  
 
-Currently supported texture formats:  
+Currently supported texture/animation formats:  
 &#8195; OCGLT (v0.1-v0.2)  
+&#8195; OCGLA (v0.1)  
 &#8195; .pic by IgorTimofeev (only available if DoubleBuffering used, otherwise the texture will replaced with a pink box with the size of the picture).    
+&#8195; pan (picture animation) (v0.1) based on the .pic format by IgorTimofeev (only available if DoubleBuffering used, otherwise the texture will replaced with a pink box with the size of the picture).    
 
 The following args are accepted.
 Multiple accepted arg names are seperated by `/`.  
