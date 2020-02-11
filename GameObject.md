@@ -15,8 +15,8 @@ For more informations see:
 
 # Components
 A GameObject can contain various components like sprites or trigger.
-The components a GameObject have are defined at the creation of it.
-That can happen directly in the class or via argument on creation.
+The components a GameObject has are defined at the creation of it.
+That can happen directly in the class or via argument at creation.
 
 For more informations see: [GameObject components](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-components).
 
@@ -24,7 +24,7 @@ For more informations see: [GameObject components](https://github.com/NosPo-Stud
 
 ### RenderArea:addGO(GameObject: string, args: table) GameObject: table
 This is the function you should use to create a new GameObject.
-It return the created GameObject.
+It returns the created GameObject.
 
 | Parameter | Type | Description |
 | - | - | - |
@@ -32,7 +32,7 @@ It return the created GameObject.
 | args | table | The arguments for the GameObject you wanna add. |
 
 The following args are accepted.
-If a arg defined in the source of the GameObject already it will be ignored.  
+If an arg is already defined in the source of the GameObject it will be ignored.  
 Multiple accepted arg names are seperated by `/`.  
 *Optional arg.
 
@@ -63,8 +63,19 @@ Moves the GameObject to the position.
 | x | int | The position in pixels to move to on the x axis. |
 | y | int | The position in pixels to move to on the y axis. |
 
+### GameObject:attach(GameObject: table)
+Attaches the GameObject to an other GameObject.
+If the GameObject have a RigidBody attached the connection can be lax (see: [GameObject-components](https://github.com/NosPo-Studio/NosGa-Engine/wiki/GameObject-components#RigidBody))
+
+| Parameter | Type | Description |
+| - | - | - |
+| GameObject | table| The GameObject you want attach to. |
+
+### GameObject:detach()
+Detaches the attached GameObject.
+
 ### GameObject:getName(): name: string
-Returns the name given as argument on creation.
+Returns the name given as argument at creation.
 
 ### GameObject:getPos(): posX: int, posY: int
 Returns the current position in the scene.
