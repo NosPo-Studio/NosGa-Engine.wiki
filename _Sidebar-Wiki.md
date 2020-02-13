@@ -12,6 +12,7 @@
 [RenderArea](https://github.com/NosPo-Studio/NosGa-Engine/wiki/RenderArea)  
 [EventHandler](https://github.com/NosPo-Studio/NosGa-Engine/wiki/EventHandler)  
 [NosGa signals](https://github.com/NosPo-Studio/NosGa-Engine/wiki/NosGa-signals)  
+[Particle system](https://github.com/NosPo-Studio/NosGa-Engine/wiki/Particle-system)
 
 # Templates
 [State template](https://github.com/NosPo-Studio/NosGa-Engine/wiki/State-template)  
